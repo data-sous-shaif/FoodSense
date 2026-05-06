@@ -296,6 +296,7 @@ with right:
                     f"⚠️ More symptoms with **{worst['portion']}** portions.\n\n"
                     f"💡 Try **{best['portion']}** portions instead."
                 )
+            # The block code to ensure the portion 
             else:
                 st.info(
                     "ℹ️ Portion size does not seem to change symptoms much.\n\n"

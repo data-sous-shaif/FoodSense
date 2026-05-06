@@ -10,7 +10,6 @@ After logging 200+ meals, I found that symptoms were inconsistent and difficult 
 
 I built **FoodSense** to transform messy, self-tracked food data into clear, data-backed insights that support better decisions rather than guesswork.
 
----
 
 ## What I Built
 An end-to-end analytics prototype that converts unstructured health data into interpretable patterns using exploratory analysis and visualization.
@@ -33,7 +32,6 @@ This approach allowed the analysis to reflect realistic, noisy, real-world patte
 
 ![FoodSense App Preview](app_preview.jpg)
 
----
 
 ## Key Insights
 📊 **Food category signal emerged from noise**  
@@ -48,8 +46,6 @@ Poor sleep combined with high stress **nearly doubled symptom likelihood**, rega
 🍳 **Preparation style > ingredients**  
 Rich, dairy-heavy cooking methods consistently clustered in high-risk outcomes, while simpler preparations were better tolerated.
 
----
-
 ## Technical Highlights
 - Cleaned and structured raw CSV data using **Pandas** with SQL-style aggregations  
 - Performed exploratory and grouped analysis to detect patterns across food, behavior, and context  
@@ -57,14 +53,10 @@ Rich, dairy-heavy cooking methods consistently clustered in high-risk outcomes, 
 - Implemented logic to identify interaction effects between variables (food × portion × context)  
 - Designed a single-screen UI optimized for quick interpretation rather than complex navigation  
 
----
-
 ## Impact
 Converted **200+ real-world meal logs** into a practical decision-support system that extracts signal from noisy, imperfect data—demonstrating applied analytics, not just visualization.
 
 This project reflects how real data analysis works: incomplete data, subjective inputs, and patterns that only emerge through structured aggregation and thoughtful interpretation.
-
----
 
 ## Repository Structure
 
